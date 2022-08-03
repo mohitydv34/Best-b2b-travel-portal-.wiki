@@ -1,0 +1,5 @@
+Welcome to the Best-b2b-travel-portal- wiki!
+An online [**Best B2B travel portal**](https://www.leenticing.com/) is a must for every travel agent. Many B2C companies offer significant cashback and other discounts when you book your flights or other services online via their platform. They are not suitable for travel agents as their cancellation and refund policies can be very unfriendly.
+These B2C portals are better suited to small needs such as booking domestic bus or train tickets. However, when it comes time to book international tickets, people want to find a reliable B2B portal that they can use to book tickets and receive professional services. help.
+If you are a travel agency, the B2B portal is the best way to sell tickets and other services. The question now is: Which is the best B2B portal? Let's take a look at this list of India's top B2B portals.
+![](https://miro.medium.com/max/1400/1*KausvSVvq52YllkPWD5Tag.jpeg)
